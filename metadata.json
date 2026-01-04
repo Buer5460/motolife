@@ -1,0 +1,8 @@
+
+{
+  "name": "MotoLife - 二手摩托与生活服务平台",
+  "description": "一个集二手摩托交易、生活服务分享与社区论坛于一体的全功能交易平台，具有科技感UI设计、完善的用户体系及后台管理功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
